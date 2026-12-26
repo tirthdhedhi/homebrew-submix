@@ -6,6 +6,8 @@ Install [Submix](https://github.com/tirthdhedhi/submix), a macOS menu-bar audio 
 brew install --cask tirthdhedhi/submix/submix
 ```
 
+If a recent Homebrew version asks you to trust this cask, use `brew trust --cask tirthdhedhi/submix/submix`, then repeat the install.
+
 Requires macOS 15+ and Apple Silicon. This tap currently distributes the **0.6.0 Beta, build 15** DMG with a pinned SHA-256 checksum.
 
 ## First launch

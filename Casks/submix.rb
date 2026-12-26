@@ -8,7 +8,7 @@ cask "submix" do
   homepage "https://github.com/tirthdhedhi/submix"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Submix.app"
 
