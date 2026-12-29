@@ -1,6 +1,6 @@
 cask "submix" do
-  version "0.6.0-beta.1,15"
-  sha256 "081a24265f98fa94f44479230a8f171165da96880dbe54ab149199f4845f6e2b"
+  version "0.6.0-beta.2,16"
+  sha256 "7535b6ea5da557695d112622d13689625a6b4c2603c3022541e4a6d52ef97f03"
 
   url "https://github.com/tirthdhedhi/submix/releases/download/v#{version.csv.first}/Submix-0.6.0-#{version.csv.second}.dmg"
   name "Submix"
